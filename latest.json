@@ -1,6 +1,6 @@
 {
- "version": "6.5",
- "file": "pokelink-6.5.plk",
- "notes": "• Painel das lives refeito: só quem está farmando ocupa cartão grande; quem está ao vivo esperando vaga virou um cartão pequeno com os pontos e o lugar na fila.\n• Só 2 lives por conta na Kick e na Twitch: as duas só contam 2 ao mesmo tempo, e as outras gastavam o PC sem render ponto. Os demais canais ficam de reserva.\n• Muito mais leve: o jogo passou a desenhar 76% menos. Em quatro contas é o que mais alivia a placa de vídeo, e nada muda no farm.\n• Auto Resgate novo na Kick e na Twitch: escolha por bônus se quer 1h, 3h, 5h, 10h ou o maior pacote que o saldo pagar.\n• A Kick mudou o preço dos bônus (o +15% XP caiu de 300 para 200) e o PokeLink agora lê o preço do canal sozinho, em vez de ter o número fixo.\n• Fila das lives: dá para escolher a ordem dos canais e ver, em cada um, quantos pontos ele tem e quem entra quando uma live fecha.\n• …e mais 13 melhorias.",
- "data": "2026-12-05T19:31:31.975Z"
+ "version": "6.6",
+ "file": "pokelink-6.6.plk",
+ "notes": "• O auto-resgate da Twitch voltou a funcionar sozinho. Ele estava quebrado desde 22/11 e falhava em silêncio.\n• A atualização agora acha o pacote certo no GitHub mesmo quando o nome está com maiúscula trocada, em vez de dar erro.\n• Falha de resgate deixou de ser invisível: agora cada uma aparece no histórico, com o motivo.\n• A tela de Extensões parou de prometer extensão que você não tem.",
+ "data": "2026-12-05T19:57:41.195Z"
 }
