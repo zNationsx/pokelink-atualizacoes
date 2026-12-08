@@ -1,6 +1,6 @@
 {
- "version": "6.6",
- "file": "pokelink-6.6.plk",
- "notes": "• O auto-resgate da Twitch voltou a funcionar sozinho. Ele estava quebrado desde 22/11 e falhava em silêncio.\n• A atualização agora acha o pacote certo no GitHub mesmo quando o nome está com maiúscula trocada, em vez de dar erro.\n• Falha de resgate deixou de ser invisível: agora cada uma aparece no histórico, com o motivo.\n• A tela de Extensões parou de prometer extensão que você não tem.",
- "data": "2026-12-05T19:57:41.195Z"
+ "version": "7.0",
+ "file": "pokelink-7.0.plk",
+ "notes": "",
+ "data": "2026-12-08T02:07:11.454Z"
 }
