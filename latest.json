@@ -1,6 +1,6 @@
 {
- "version": "11.20",
- "file": "pokelink-11.20.plk",
- "notes": "",
- "data": "2026-12-18T01:41:20.013Z"
+ "version": "11.21",
+ "file": "pokelink-11.21.plk",
+ "notes": "• O painel da direita virou parte do trilho da esquerda: um lado só, e mais tela para o jogo.\n• No lugar do gráfico de consumo entraram os botões da Twitch e da Kick, com quantas lives estão abertas.\n• Cada conta aparece com o retrato do treinador, o mesmo que o Mega Eco mostra.\n• Os dois faixões de aviso da Twitch saíram: o aviso agora fica no próprio ajuste, sem ocupar a tela.\n• Twitch e Kick foram redesenhadas: uma tabela limpa de Canal, Meta e Pontos.\n• Só quem está ao vivo aparece; os canais fora do ar ficam atrás de uma linha só.\n• Os ajustes de cada plataforma saíram de Configurações e foram para a página dela.",
+ "data": "2026-12-18T01:46:05.046Z"
 }
